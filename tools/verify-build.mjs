@@ -18,7 +18,13 @@ function collectHtml(folder) {
     else if (entry.name.endsWith('.html')) htmlFiles.push(target);
   });
   walk(folder);
-  return htmlFiles.map((file) => readFileSync(file, 'utf8')).join('\n');
+  return htmlFiles.map(file => {
+    const html = readFileSync(file, 'utf8');
+    for (const [, src] of html.matchAll(/<img\b[^>]*?\ssrc="(\/(?!\/)[^"]+)"/gi)) {
+      check(existsSync(join(output, decodeURIComponent(src.split(/[?#]/)[0]))), 'Missing image: ' + src);
+    }
+    return html;
+  }).join('\n');
 }
 
 function markdownFiles(folder) {
@@ -151,11 +157,21 @@ const searchPages = [
   ['it', 'Cerca negli articoli']
 ];
 for (const [directory, heading] of searchPages) {
+  const entries = JSON.parse(readFileSync(join(output, directory, 'search.json'), 'utf8'));
+  const prefix = directory ? '/' + directory + '/' : '/';
+  const urls = new Set();
+  for (const { title, content, url } of entries) {
+    check(title && content && url.startsWith(prefix) && !url.includes('//'), 'Invalid index entry: ' + url);
+    check(!urls.has(url), 'Duplicate search result: ' + url);
+    urls.add(url);
+    check(existsSync(join(output, decodeURIComponent(url), 'index.html')), 'Missing article: ' + url);
+  }
+  check(entries.length > 0, 'Empty index: ' + prefix);
   const page = readFileSync(join(output, directory, 'search/index.html'), 'utf8');
   check(page.includes(heading), `Search page heading is missing for ${directory || 'zh-cn'}.`);
   check(page.includes('search.css'), `Search stylesheet is missing for ${directory || 'zh-cn'}.`);
   check(page.includes('search.js'), `Search script is missing for ${directory || 'zh-cn'}.`);
-  check(page.includes(`${directory ? `/${directory}` : ''}/search.xml`), `Search index path is incorrect for ${directory || 'zh-cn'}.`);
+  check(page.includes(`${directory ? `/${directory}` : ''}/search.json`), `Search index path is incorrect for ${directory || 'zh-cn'}.`);
   check(page.includes('js/search.js'), `Search script is missing for ${directory || 'zh-cn'}.`);
   check(!page.includes('js/media-library.js'), `Media script should not load on search for ${directory || 'zh-cn'}.`);
 }

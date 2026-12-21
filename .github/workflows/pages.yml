@@ -22,12 +22,16 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
       - name: Install dependencies
         run: npm ci
       - name: Build and verify all languages
         run: npm run check
+      - name: Test desktop and mobile navigation
+        run: |
+          npx playwright install --with-deps chromium --only-shell
+          npm run test:browser
       - name: Prepare and verify Neocities mirror
         run: |
           node tools/test-neocities.mjs
@@ -73,7 +77,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: 20
+          node-version: 24
       - name: Download Neocities artifact
         uses: actions/download-artifact@v4
         with:

@@ -7,7 +7,7 @@ const destination = join(root, 'public-neocities');
 const mainOrigin = 'https://vesaluna.com';
 const mirrorOrigin = 'https://vesaluna.neocities.org';
 
-for (const route of ['index.html', 'en/index.html', 'it/index.html', 'search.xml']) {
+for (const route of ['index.html', 'en/index.html', 'it/index.html', 'search.json']) {
   if (!existsSync(join(source, route))) throw new Error(`Build the blog first: missing ${route}`);
 }
 
@@ -40,7 +40,7 @@ for (const prefix of ['', 'en/', 'it/']) {
   if (!home.includes(`href="${mainOrigin}/${prefix}"`) || !home.includes(mirrorOrigin)) {
     throw new Error(`Mirror links or canonical failed: ${prefix || 'Chinese'}`);
   }
-  const search = readFileSync(join(destination, prefix, 'search.xml'), 'utf8');
+  const search = readFileSync(join(destination, prefix, 'search.json'), 'utf8');
   if (search.includes(mainOrigin)) throw new Error(`Search links still use main site: ${prefix}`);
 }
 console.log(`Prepared Neocities mirror: ${count} text assets, three languages, original canonicals preserved.`);

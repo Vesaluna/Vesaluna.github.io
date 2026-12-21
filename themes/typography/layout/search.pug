@@ -11,7 +11,8 @@ block content
     .autopagerize_page_element
         .content.search-page(
             data-search-page,
-            data-search-index=url_for('search.xml'),
+            data-search-index=url_for('search.json'),
+            data-search-retry=__('SearchRetry'),
             data-search-empty=__('SearchEmpty'),
             data-search-count=__('SearchCount'),
             data-search-error=__('SearchError')

@@ -24,6 +24,7 @@ SearchPlaceholder: Inserisci parole dal titolo o dal testo
 SearchPrompt: ''
 SearchEmpty: Nessun articolo corrispondente
 SearchCount: 'Risultati: {count}'
+SearchRetry: Riprova
 SearchError: L'indice di ricerca al momento non è disponibile
 All: Tutte
 Books: Libri

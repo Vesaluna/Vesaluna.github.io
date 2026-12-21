@@ -1,4 +1,5 @@
-import { rmSync, readFileSync, existsSync, writeFileSync, readdirSync } from 'node:fs';
+import routes from './routes.cjs';
+import { rmSync, readFileSync, existsSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { resolve } from 'node:path';
 import yaml from 'js-yaml';
@@ -32,26 +33,14 @@ function validateMedia() {
   }
 }
 
-function markdownFiles(directory) {
-  if (!existsSync(directory)) return [];
-  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
-    if (entry.name.startsWith('.') || entry.name === '_drafts') return [];
-    const target = resolve(directory, entry.name);
-    return entry.isDirectory() ? markdownFiles(target) : (/\.md$/i.test(entry.name) ? [target] : []);
-  });
-}
-
 function validateTranslations() {
-  const sources = { 'zh-cn': 'source', en: 'source-en', it: 'source-it' };
+  const sources = routes.LANGUAGES;
   const keys = {};
 
-  for (const [language, directory] of Object.entries(sources)) {
+  for (const [language, { source: directory }] of Object.entries(sources)) {
     keys[language] = new Set();
-    for (const file of markdownFiles(resolve(root, directory))) {
-      const text = readFileSync(file, 'utf8');
-      const frontMatter = text.match(/^---\s*\n([\s\S]*?)\n---/);
-      if (!frontMatter) throw new Error(`Missing front matter: ${file}`);
-      const data = yaml.load(frontMatter[1]) || {};
+    for (const file of routes.markdownFiles(resolve(root, directory))) {
+      const { data } = routes.parseDocument(file);
       if (data.lang !== language) throw new Error(`Expected lang: ${language} in ${file}`);
       if (!data.translation_key) throw new Error(`Missing translation_key in ${file}`);
       if (file.includes(`${resolve(root, directory, '_posts')}/`)) {

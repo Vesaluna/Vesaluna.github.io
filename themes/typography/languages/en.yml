@@ -24,6 +24,7 @@ SearchPlaceholder: Enter words from a title or article
 SearchPrompt: ''
 SearchEmpty: No matching articles found
 SearchCount: 'Results: {count}'
+SearchRetry: Retry
 SearchError: The search index is temporarily unavailable
 All: All
 Books: Books

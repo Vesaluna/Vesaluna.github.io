@@ -45,6 +45,10 @@ render_drafts: false
 post_asset_folder: false
 relative_link: false
 future: true
+marked:
+  prependRoot: false
+  lazyload: true
+
 syntax_highlighter: highlight.js
 highlight:
   enable: false
@@ -105,7 +109,6 @@ plugin:
   - hexo-generator-category-enhance
   - hexo-generator-feed
   - hexo-asset-image
-  - hexo-prism-plugin
   - hexo-toc
 
 # Generate archive page
@@ -132,15 +135,12 @@ feed:
   content_limit: 140
   content_limit_delim: ' '
 
-# For syntax highlighting
-prism_plugin:
-  mode: 'preprocess'
-  theme: 'default'
-  line_number: true
-
 # MathJax
 
 math:
+  katex:
+    css: false
+    options: { throwOnError: false }
   engine: mathjax
   mathjax:
     src: https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-AMS-MML_HTMLorMML

@@ -4,11 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const yaml = require('js-yaml');
 
-const LANGUAGES = {
-  'zh-cn': { label: '中文', prefix: '', source: 'source' },
-  en: { label: 'EN', prefix: 'en', source: 'source-en' },
-  it: { label: 'IT', prefix: 'it', source: 'source-it' }
-};
+const { LANGUAGES, buildTranslationMap, prefixRoute } = require('../tools/routes.cjs');
 
 hexo.extend.helper.register('friend_links', function friendLinks(page) {
   const language = currentLanguage.call(this, page);
@@ -25,71 +21,7 @@ hexo.extend.helper.register('friend_links', function friendLinks(page) {
   });
 });
 
-function markdownFiles(directory) {
-  if (!fs.existsSync(directory)) return [];
-  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
-    if (entry.name.startsWith('.') || entry.name === '_drafts') return [];
-    const target = path.join(directory, entry.name);
-    if (entry.isDirectory()) return markdownFiles(target);
-    return /\.md$/i.test(entry.name) ? [target] : [];
-  });
-}
-
-function parseDocument(file) {
-  const source = fs.readFileSync(file, 'utf8');
-  const match = source.match(/^---\s*\n([\s\S]*?)\n---/);
-  if (!match) return { data: {}, source };
-  return { data: yaml.load(match[1]) || {}, source };
-}
-
-function normalizeRoute(route) {
-  const value = String(route || '').replace(/^\/+/, '').replace(/index\.html$/, '');
-  return `/${value}${value && !value.endsWith('/') ? '/' : ''}`;
-}
-
-function prefixRoute(route, language) {
-  const normalized = normalizeRoute(route);
-  const prefix = LANGUAGES[language].prefix;
-  if (!prefix) return normalized;
-  if (normalized === `/${prefix}/` || normalized.startsWith(`/${prefix}/`)) return normalized;
-  return `/${prefix}${normalized}`;
-}
-
-function routeFor(file, sourceRoot, language, document) {
-  if (document.data.permalink) return prefixRoute(document.data.permalink, language);
-
-  const relative = path.relative(sourceRoot, file).split(path.sep).join('/');
-  if (relative.startsWith('_posts/')) {
-    const dateMatch = document.source.match(/^date:\s*(\d{4})-(\d{2})-(\d{2})/m);
-    if (!dateMatch) return null;
-    const slug = path.basename(relative, path.extname(relative));
-    return prefixRoute(`${dateMatch[1]}/${dateMatch[2]}/${dateMatch[3]}/${slug}/`, language);
-  }
-
-  const pageRoute = relative
-    .replace(/(^|\/)index\.md$/i, '$1')
-    .replace(/\.md$/i, '/');
-  return prefixRoute(pageRoute, language);
-}
-
-function buildTranslationMap() {
-  const translations = {};
-  Object.entries(LANGUAGES).forEach(([language, settings]) => {
-    const sourceRoot = path.join(hexo.base_dir, settings.source);
-    markdownFiles(sourceRoot).forEach((file) => {
-      const document = parseDocument(file);
-      const key = document.data.translation_key;
-      if (!key) return;
-      const route = routeFor(file, sourceRoot, language, document);
-      if (!route) return;
-      translations[key] ||= {};
-      translations[key][language] = route;
-    });
-  });
-  return translations;
-}
-
-const translationMap = buildTranslationMap();
+const translationMap = buildTranslationMap(hexo.base_dir);
 
 function currentLanguage(page) {
   const configured = Array.isArray(this.config.language)

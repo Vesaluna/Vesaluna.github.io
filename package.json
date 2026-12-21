@@ -9,30 +9,34 @@
     "deploy:neocities": "node tools/deploy-neocities.mjs",
     "build:zh": "hexo generate",
     "clean": "hexo clean",
-    "server": "hexo server"
+    "server": "hexo server",
+    "test:browser": "node tools/browser.mjs"
   },
   "hexo": {
     "version": "7.2.0"
   },
   "dependencies": {
     "hexo": "^7.0.0",
-    "hexo-algolia": "^1.3.2",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category-enhance": "^0.1.6",
     "hexo-generator-feed": "^4.0.0",
     "hexo-generator-index": "^3.0.0",
-    "hexo-generator-searchdb": "^1.4.1",
     "hexo-generator-tag": "^2.0.0",
     "hexo-math": "^5.0.0",
-    "hexo-prism-plugin": "^2.3.0",
     "hexo-renderer-ejs": "^2.0.0",
-    "hexo-renderer-kramed": "^0.1.4",
+    "hexo-renderer-marked": "^7.0.1",
     "hexo-renderer-pug": "^3.0.0",
-    "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
-    "hexo-theme-landscape": "^1.0.0",
     "hexo-wordcount": "^6.0.1",
-    "js-yaml": "^4.1.0",
-    "typed.js": "^2.1.0"
+    "htmlparser2": "^10.1.0",
+    "js-yaml": "^4.3.3"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  },
+  "overrides": {
+    "hexo-math": {
+      "katex": "0.19.1"
+    }
   }
 }
