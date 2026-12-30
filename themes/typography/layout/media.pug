@@ -13,8 +13,18 @@ block content
             h1.media-page-title= page.title
             if page.content
                 .media-page-intro!= page.content
-            - var items = media_items(page);
-            - var years = [...new Set(items.map(function (item) { return item.periodKey === 'undated' ? 'undated' : item.periodKey.slice(0, 4); }))];
+            - var { items, years, periods, stats, backlogCount } = media_library(page);
+            if stats.length
+                details.media-stats
+                    summary= __('AnnualStats')
+                    each row in stats
+                        div.media-stat(data-stat-year=row.year)
+                            strong= row.year
+                            span= __('AnnualBooks', row.book)
+                            span= __('AnnualMovies', row.movie)
+                            span= __('AnnualGames', row.game)
+                            if row.perfect
+                                span= __('AnnualPerfect', row.perfect)
             if years.length
                 .media-years(role="group", aria-label=__('Year'))
                     button.media-year.is-active(type="button", data-media-year="all", aria-pressed="true")= __('All')
@@ -25,28 +35,30 @@ block content
                 button.media-filter(type="button", data-media-filter="book", aria-pressed="false")= __('Books')
                 button.media-filter(type="button", data-media-filter="game", aria-pressed="false")= __('Games')
                 button.media-filter(type="button", data-media-filter="movie", aria-pressed="false")= __('Movies')
+                if backlogCount
+                    button.media-filter(type="button", data-media-filter="backlog", aria-pressed="false")
+                        = __('Backlog')
+                        span(data-backlog-count)= ' · ' + backlogCount
+            .media-filters.media-statuses(role="group", aria-label=__('GameStatus'), hidden)
+                each status in ['All', 'GameCompleted', 'GamePerfect', 'GamePlaying']
+                    button.media-filter(type="button", data-game-status=status, class=status === 'All' ? 'is-active' : '', aria-pressed=status === 'All' ? 'true' : 'false')= __(status)
             if items.length
-                - var periodGroups = [];
-                - var periodGroupByKey = {};
-                - items.forEach(function (item) {
-                -   if (!periodGroupByKey[item.periodKey]) {
-                -     periodGroupByKey[item.periodKey] = { key: item.periodKey, label: item.periodLabel, items: [] };
-                -     periodGroups.push(periodGroupByKey[item.periodKey]);
-                -   }
-                -   periodGroupByKey[item.periodKey].items.push(item);
-                - });
-                each period in periodGroups
-                    section.media-period(data-media-group=period.key, data-media-year=period.key === 'undated' ? 'undated' : period.key.slice(0, 4))
-                        h2.media-period-title= period.label
+                each period in periods
+                    section.media-period(data-media-group=period.key, data-media-year=period.year, hidden=period.backlog)
+                        h2.media-period-title
+                            if period.backlog || period.playing
+                                = __(period.backlog ? 'Backlog' : 'GamePlaying') + ' · ' + (period.year === 'undated' ? __('Undated') : __(period.backlog ? 'AcquiredYear' : 'PlayedYear', period.year))
+                            else
+                                = period.label
                         .media-grid
                             each item in period.items
-                                button.media-card(type="button", data-media-type=item.type, data-media-target='media-dialog-' + item.id, aria-label=__('OpenReview', item.title))
+                                button.media-card(type="button", data-media-type=item.backlog ? 'backlog' : item.type, data-media-status=item.status || undefined, data-media-target='media-dialog-' + item.id, aria-label=__('OpenReview', item.title))
                                     if item.cover
                                         img.media-cover(src=item.cover, alt=item.title, width="320", height="480", loading="lazy", decoding="async")
                                     else
                                         span.media-cover-placeholder= item.title
                                     span.media-card-title= item.title
-                p.media-filter-empty(hidden)= __('NoMediaForFilter')
+                p.media-filter-empty(hidden, role="status")= __('NoMediaForFilter')
                 each item in items
                     dialog.media-dialog(id='media-dialog-' + item.id, aria-labelledby='media-title-' + item.id)
                         .media-dialog-inner

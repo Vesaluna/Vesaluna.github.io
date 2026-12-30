@@ -33,6 +33,14 @@ Movies: 影视
 OpenReview: 查看『%s』
 Close: 关闭
 FinishedOn: 完成于
+AnnualStats: '年度统计'
+AnnualBooks: '读完 %s 本书'
+AnnualMovies: '看完 %s 部影视'
+AnnualGames: '通关 %s 款游戏'
+AnnualPerfect: '其中全成就 %s 款'
+Backlog: '待玩'
+AcquiredYear: '%s 年入库'
+PlayedYear: '%s 年最后游玩'
 GameStatus: 游戏状态
 GamePerfect: 全成就
 GameCompleted: 已通关

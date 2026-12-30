@@ -49,7 +49,20 @@ try {
       console.log(width, prefix, 'search, retry, article and translation OK');
     }
     await page.goto(origin + '/works/');
-    await page.locator('[data-media-target]').first().click();
+    const visibleCards = page.locator('[data-media-target]:visible');
+    await page.locator('.media-stats summary').click();
+    assert(await page.locator('[data-stat-year="2026"]').isVisible());
+    assert.equal(await page.locator('[data-media-type="backlog"]:visible').count(), 0);
+    await page.locator('[data-media-filter="game"]').click();
+    await page.locator('[data-game-status="GamePerfect"]').click();
+    assert(await visibleCards.count() > 0);
+    assert(await visibleCards.evaluateAll(cards => cards.every(c => c.dataset.mediaStatus === 'GamePerfect')));
+    await page.locator('button[data-media-year="2025"]').click();
+    await page.locator('[data-media-filter="backlog"]').click();
+    assert(await visibleCards.count() > 0);
+    assert(await visibleCards.evaluateAll(cards => cards.every(c =>
+      c.dataset.mediaStatus === 'GameUnstarted' && c.closest('section').dataset.mediaYear === '2025')));
+    await visibleCards.first().click();
     await page.locator('dialog[open]').waitFor();
     await page.keyboard.press('Escape');
     await page.locator('dialog[open]').waitFor({ state: 'hidden' });

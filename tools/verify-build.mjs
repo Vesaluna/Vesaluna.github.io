@@ -128,7 +128,7 @@ const mediaPage = readFileSync(join(output, 'works/index.html'), 'utf8');
 const steamGames = media.filter((item) => item.type === 'game' && item.steam_appid);
 const steamGamesWithAcquiredDate = steamGames.filter((item) => item.acquired_on);
 const manualEntries = media.filter((item) => item.id.startsWith('manual-'));
-check(media.length === 165, `Expected 165 media entries, found ${media.length}.`);
+check(media.length === 162, `Expected 162 media entries, found ${media.length}.`);
 check(manualEntries.length === 21, `Expected 21 manually added entries, found ${manualEntries.length}.`);
 check(mediaPage.includes('2026 年第一季度'), 'Works page is missing the 2026 first-quarter group.');
 check(mediaPage.includes('2026 年第二季度'), 'Works page is missing the 2026 second-quarter group.');
@@ -137,8 +137,8 @@ check(mediaPage.includes('2025 年第一季度'), 'Works page is missing quarter
 check(mediaPage.includes('日期未记录'), 'Works page is missing the undated group.');
 check(mediaPage.includes('Steam 游戏时长'), 'Works page is missing Steam playtime details.');
 check(mediaPage.includes('Steam 入库时间'), 'Works page is missing Steam acquisition dates.');
-check(steamGames.length === 62, `Expected 62 Steam library entries, found ${steamGames.length}.`);
-check(steamGamesWithAcquiredDate.length === 62, `Expected 62 known Steam acquisition dates, found ${steamGamesWithAcquiredDate.length}.`);
+check(steamGames.length === 59, `Expected 59 Steam library entries, found ${steamGames.length}.`);
+check(steamGamesWithAcquiredDate.length === 59, `Expected 59 known Steam acquisition dates, found ${steamGamesWithAcquiredDate.length}.`);
 for (const item of media) {
   if (item.cover.startsWith('/')) {
     const cover = resolve(output, item.cover.replace(/^\//, ''));

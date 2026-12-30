@@ -138,15 +138,14 @@ function mediaPlaytime(value, language) {
       : `${amount} hours`;
 }
 
-hexo.extend.helper.register('media_items', function mediaItems(page) {
+hexo.extend.helper.register('media_library', function mediaLibrary(page) {
   const language = currentLanguage.call(this, page);
-  const items = mediaData().map((item) => {
+  const items = mediaData().filter(item => !item.software).map((item) => {
     const requestedReview = localized(item.review && item.review[language], language);
     const chineseReview = localized(item.review && item.review['zh-cn'], 'zh-cn');
-    const game = item.type === 'game' && !item.software;
+    const game = item.type === 'game';
     const perfectOn = game ? dateOnly(item.all_achievements_on) : '';
     const finishedOn = dateOnly(item.finished_on) || perfectOn;
-    const period = mediaPeriod(finishedOn, language);
     let status = '';
     if (game) {
       if (perfectOn) status = 'GamePerfect';
@@ -154,6 +153,11 @@ hexo.extend.helper.register('media_items', function mediaItems(page) {
       else if (item.last_played_on || item.playtime_minutes > 0) status = 'GamePlaying';
       else if (item.playtime_minutes === 0) status = 'GameUnstarted';
     }
+    const backlog = status === 'GameUnstarted';
+    const playing = status === 'GamePlaying';
+    const sortDate = dateOnly(backlog ? item.acquired_on : playing ? item.last_played_on : finishedOn);
+    const period = mediaPeriod(sortDate, language);
+    const groupYear = period.key === 'undated' ? 'undated' : period.key.slice(0, 4);
     return {
       id: item.id,
       type: item.type,
@@ -167,7 +171,8 @@ hexo.extend.helper.register('media_items', function mediaItems(page) {
       lastPlayedOn: dateOnly(item.last_played_on),
       acquiredOn: dateOnly(item.acquired_on),
       playtime: mediaPlaytime(item.playtime_minutes, language),
-      periodKey: period.key,
+      backlog, playing, sortDate, groupYear,
+      periodKey: backlog ? 'backlog-' + groupYear : playing ? 'playing-' + groupYear : period.key,
       periodLabel: period.label,
       completedCount: Number(item.completed_count || 1),
       tags: Array.isArray(item.tags) ? item.tags : [],
@@ -178,8 +183,27 @@ hexo.extend.helper.register('media_items', function mediaItems(page) {
       hasReview: Boolean(requestedReview || chineseReview)
     };
   });
-  return items.sort((left, right) => {
-    const dateOrder = String(right.finishedOn || '').localeCompare(String(left.finishedOn || ''));
-    return dateOrder || left.title.localeCompare(right.title, language);
-  });
+  // Keep the completed timeline, unfinished games and backlog separate.
+  items.sort((a, b) => Number(a.backlog) - Number(b.backlog)
+    || Number(a.playing) - Number(b.playing)
+    || b.sortDate.localeCompare(a.sortDate) || a.title.localeCompare(b.title, language));
+  const groups = new Map();
+  const totals = new Map();
+  for (const item of items) {
+    const { periodKey, groupYear } = item;
+    if (!groups.has(periodKey)) {
+      groups.set(periodKey, { key: periodKey, year: groupYear, label: item.periodLabel,
+        backlog: item.backlog, playing: item.playing, items: [] });
+    }
+    groups.get(periodKey).items.push(item);
+    if (!item.finishedOn || groupYear === 'undated') continue;
+    if (!totals.has(groupYear)) totals.set(groupYear, { year: groupYear, book: 0, movie: 0, game: 0, perfect: 0 });
+    const row = totals.get(groupYear);
+    row[item.type]++;
+    if (item.perfectOn) row.perfect++;
+  }
+  const years = [...new Set(items.map(item => item.groupYear))].sort().reverse();
+  if (years[0] === 'undated') years.push(years.shift());
+  return { items, years, periods: [...groups.values()], stats: [...totals.values()],
+    backlogCount: items.filter(item => item.backlog).length };
 });

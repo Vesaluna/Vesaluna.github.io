@@ -8,47 +8,60 @@
   var empty = document.querySelector('.media-filter-empty');
   if (!cards.length && !filters.length && !years.length) return;
 
+  var statuses = Array.from(document.querySelectorAll('[data-game-status]'));
+  var statusBar = document.querySelector('.media-statuses');
+  var backlogCount = document.querySelector('[data-backlog-count]');
   var selectedType = 'all';
   var selectedYear = 'all';
+  var selectedStatus = 'All';
 
   function updateVisible() {
+    statusBar.hidden = selectedType !== 'game';
+    var waiting = 0;
     cards.forEach(function (card) {
       var group = card.closest('[data-media-group]');
-      var matchesYear = selectedYear === 'all' || (group && group.getAttribute('data-media-year') === selectedYear);
-      var matchesType = selectedType === 'all' || card.getAttribute('data-media-type') === selectedType;
-      card.hidden = !matchesYear || !matchesType;
+      var type = card.dataset.mediaType;
+      var status = card.dataset.mediaStatus;
+      var matchesYear = selectedYear === 'all' || group.dataset.mediaYear === selectedYear;
+      if (matchesYear && type === 'backlog') waiting++;
+      var matchesType = selectedType === 'all' ? type !== 'backlog' : type === selectedType;
+      var matchesStatus = selectedType !== 'game' || selectedStatus === 'All'
+        || status === selectedStatus || (selectedStatus === 'GameCompleted' && status === 'GamePerfect');
+      card.hidden = !(matchesYear && matchesType && matchesStatus);
     });
+    if (backlogCount) backlogCount.textContent = ' · ' + waiting;
     groups.forEach(function (group) {
-      group.hidden = !Array.prototype.some.call(group.querySelectorAll('[data-media-target]'), function (card) {
-        return !card.hidden;
-      });
+      group.hidden = !group.querySelector('[data-media-target]:not([hidden])');
     });
     if (empty) empty.hidden = cards.some(function (card) { return !card.hidden; });
   }
 
-  filters.forEach(function (filter) {
-    filter.addEventListener('click', function () {
-      selectedType = filter.getAttribute('data-media-filter');
-      filters.forEach(function (item) {
-        var active = item === filter;
-        item.classList.toggle('is-active', active);
-        item.setAttribute('aria-pressed', String(active));
-      });
-      updateVisible();
+  function activate(buttons, selected) {
+    buttons.forEach(function (button) {
+      var active = button === selected;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
     });
-  });
+  }
 
-  years.forEach(function (year) {
-    year.addEventListener('click', function () {
-      selectedYear = year.getAttribute('data-media-year');
-      years.forEach(function (item) {
-        var active = item === year;
-        item.classList.toggle('is-active', active);
-        item.setAttribute('aria-pressed', String(active));
+  function bind(buttons, select) {
+    buttons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        activate(buttons, button);
+        select(button.dataset);
+        updateVisible();
       });
-      updateVisible();
     });
+  }
+
+  bind(filters, function (data) {
+    selectedType = data.mediaFilter;
+    selectedStatus = 'All';
+    activate(statuses, statuses[0]);
   });
+  bind(years, function (data) { selectedYear = data.mediaYear; });
+  bind(statuses, function (data) { selectedStatus = data.gameStatus; });
+  updateVisible();
 
   cards.forEach(function (card) {
     var dialog = document.getElementById(card.getAttribute('data-media-target'));

@@ -33,6 +33,14 @@ Movies: Film & TV
 OpenReview: 'Open “%s”'
 Close: Close
 FinishedOn: Finished on
+AnnualStats: 'Year in review'
+AnnualBooks: 'Books read: %s'
+AnnualMovies: 'Film & TV: %s'
+AnnualGames: 'Games completed: %s'
+AnnualPerfect: 'With all achievements: %s'
+Backlog: 'To play'
+AcquiredYear: 'Added in %s'
+PlayedYear: 'Last played in %s'
 GameStatus: Game status
 GamePerfect: All achievements
 GameCompleted: Completed

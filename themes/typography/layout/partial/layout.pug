@@ -21,6 +21,6 @@ html(lang=documentLang)
         if page.path == "index.html"
             script(src= url_for('js/home-quotes.js'))
         if page.layout == "media"
-            script(src= url_for('js/media-library.js'))
+            script(src= url_for('js/media-library.js') + '?v=20261230')
         if page.layout == "search"
             script(src= url_for('js/search.js') + '?v=2')

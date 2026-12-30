@@ -33,6 +33,14 @@ Movies: Film e serie TV
 OpenReview: 'Apri “%s”'
 Close: Chiudi
 FinishedOn: Completato il
+AnnualStats: 'Riepilogo annuale'
+AnnualBooks: 'Libri letti: %s'
+AnnualMovies: 'Film e serie TV: %s'
+AnnualGames: 'Giochi completati: %s'
+AnnualPerfect: 'Di cui al 100%%: %s'
+Backlog: 'Da giocare'
+AcquiredYear: 'Aggiunti nel %s'
+PlayedYear: 'Ultima partita nel %s'
 GameStatus: Stato del gioco
 GamePerfect: Tutti gli obiettivi
 GameCompleted: Completato

@@ -2364,38 +2364,6 @@
     zh-cn: ''
     en: ''
     it: ''
-- id: steam-1325860
-  software: true
-  type: game
-  steam_appid: '1325860'
-  title:
-    zh-cn: VTube Studio
-    en: VTube Studio
-    it: VTube Studio
-  original_title:
-    zh-cn: ''
-    en: ''
-    it: ''
-  creator:
-    zh-cn: ''
-    en: ''
-    it: ''
-  cover: >-
-    https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1325860.webp
-  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1325860/library_600x900_2x.jpg
-  year: ''
-  finished_on: ''
-  last_played_on: '2026-09-26'
-  acquired_on: '2025-09-03'
-  playtime_minutes: 814
-  completed_count: 1
-  tags:
-    - Steam
-  link: https://store.steampowered.com/app/1325860
-  review:
-    zh-cn: ''
-    en: ''
-    it: ''
 - id: steam-105600
   type: game
   steam_appid: '105600'
@@ -2423,38 +2391,6 @@
   tags:
     - Steam
   link: https://store.steampowered.com/app/105600
-  review:
-    zh-cn: ''
-    en: ''
-    it: ''
-- id: steam-616720
-  software: true
-  type: game
-  steam_appid: '616720'
-  title:
-    zh-cn: Live2DViewerEX
-    en: Live2DViewerEX
-    it: Live2DViewerEX
-  original_title:
-    zh-cn: ''
-    en: ''
-    it: ''
-  creator:
-    zh-cn: ''
-    en: ''
-    it: ''
-  cover: >-
-    https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-616720.webp
-  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/616720/library_600x900_2x.jpg
-  year: ''
-  finished_on: ''
-  last_played_on: '2025-09-26'
-  acquired_on: '2025-09-19'
-  playtime_minutes: 12
-  completed_count: 1
-  tags:
-    - Steam
-  link: https://store.steampowered.com/app/616720
   review:
     zh-cn: ''
     en: ''
@@ -4052,36 +3988,6 @@
   completed_count: 0
   tags: [Steam]
   link: https://store.steampowered.com/app/2983250
-  review:
-    zh-cn: ''
-    en: ''
-    it: ''
-- id: steam-431730
-  software: true
-  type: game
-  steam_appid: '431730'
-  title:
-    zh-cn: "Aseprite"
-    en: "Aseprite"
-    it: "Aseprite"
-  original_title:
-    zh-cn: ''
-    en: ''
-    it: ''
-  creator:
-    zh-cn: ''
-    en: ''
-    it: ''
-  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-431730.webp
-  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431730/library_600x900.jpg
-  year: ''
-  finished_on: ''
-  last_played_on: ''
-  acquired_on: '2026-12-19'
-  playtime_minutes: 0
-  completed_count: 0
-  tags: [Steam]
-  link: https://store.steampowered.com/app/431730
   review:
     zh-cn: ''
     en: ''
