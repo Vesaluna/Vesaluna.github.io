@@ -2258,7 +2258,7 @@
   year: ''
   finished_on: ''
   last_played_on: '2025-04-20'
-  acquired_on: '2025-01-21'
+  acquired_on: '2025-01-20'
   playtime_minutes: 6036
   completed_count: 1
   tags:
@@ -2351,7 +2351,7 @@
   cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4000/library_600x900_2x.jpg
   year: ''
   finished_on: ''
-  last_played_on: '2026-05-02'
+  last_played_on: '2026-05-03'
   acquired_on: '2026-04-27'
   playtime_minutes: 1429
   completed_count: 1
@@ -2413,7 +2413,7 @@
   cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900_2x.jpg
   year: ''
   finished_on: ''
-  last_played_on: '2026-07-19'
+  last_played_on: '2026-07-20'
   acquired_on: '2026-07-14'
   playtime_minutes: 264
   completed_count: 1
@@ -2599,9 +2599,9 @@
   cover_source: https://store.steampowered.com/app/4012810
   year: ''
   finished_on: ''
-  last_played_on: '2026-12-23'
+  last_played_on: '2026-12-29'
   acquired_on: '2026-08-06'
-  playtime_minutes: 10231
+  playtime_minutes: 11070
   completed_count: 1
   tags:
     - Steam
@@ -3159,7 +3159,6 @@
     it: ''
 - id: manual-scarlet-moon-immortal
   type: game
-  steam_appid: '4048300'
   title:
     zh-cn: 绯月仙行录
     en: 'Scarlet Moon: Immortal Journey'
@@ -3177,11 +3176,8 @@
   cover_source: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4048300/01aca3baab68d279eb430d55cebea2c411bbe9f9/capsule_616x353_schinese.jpg?t=1783374041
   year: '2026'
   finished_on: '2026-08-04'
-  acquired_on: ''
-  playtime_minutes: 0
   completed_count: 1
-  tags:
-    - Steam
+  tags: []
   link: https://store.steampowered.com/app/4048300
   article_key: scarlet-moon-immortal-review
   review:
@@ -3208,7 +3204,7 @@
   finished_on: ""
   steam_appid: "3269960"
   last_played_on: "2026-08-20"
-  acquired_on: ""
+  acquired_on: '2026-07-14'
   playtime_minutes: 5
   completed_count: 1
   tags: ["Steam"]
@@ -3237,7 +3233,7 @@
   finished_on: ""
   steam_appid: "3101040"
   last_played_on: "2026-10-21"
-  acquired_on: ""
+  acquired_on: '2026-10-18'
   playtime_minutes: 624
   completed_count: 1
   tags: ["Steam"]
@@ -3266,7 +3262,7 @@
   finished_on: ""
   steam_appid: "2302660"
   last_played_on: "2026-10-21"
-  acquired_on: ""
+  acquired_on: '2026-10-18'
   playtime_minutes: 329
   completed_count: 1
   tags: ["Steam"]
@@ -3295,7 +3291,7 @@
   finished_on: ""
   steam_appid: "447530"
   last_played_on: "2026-10-26"
-  acquired_on: ""
+  acquired_on: '2026-10-23'
   playtime_minutes: 727
   completed_count: 1
   tags: ["Steam"]
@@ -3324,7 +3320,7 @@
   finished_on: ""
   steam_appid: "1129190"
   last_played_on: "2026-11-03"
-  acquired_on: ""
+  acquired_on: '2026-10-17'
   playtime_minutes: 191
   completed_count: 1
   tags: ["Steam"]
@@ -3353,7 +3349,7 @@
   finished_on: ""
   steam_appid: "3528450"
   last_played_on: "2026-10-29"
-  acquired_on: ""
+  acquired_on: '2026-10-28'
   playtime_minutes: 35
   completed_count: 1
   tags: ["Steam"]
@@ -3382,7 +3378,7 @@
   finished_on: ""
   steam_appid: "1989270"
   last_played_on: "2026-10-31"
-  acquired_on: ""
+  acquired_on: '2026-10-30'
   playtime_minutes: 516
   completed_count: 1
   tags: ["Steam"]
@@ -3411,7 +3407,7 @@
   finished_on: ""
   steam_appid: "568220"
   last_played_on: "2026-11-25"
-  acquired_on: ""
+  acquired_on: '2026-10-28'
   playtime_minutes: 3070
   completed_count: 1
   tags: ["Steam"]
@@ -3440,7 +3436,7 @@
   finished_on: ""
   steam_appid: "2527500"
   last_played_on: "2026-11-14"
-  acquired_on: ""
+  acquired_on: '2026-10-23'
   playtime_minutes: 171
   completed_count: 1
   tags: ["Steam"]
@@ -3469,7 +3465,7 @@
   finished_on: ""
   steam_appid: "264710"
   last_played_on: "2026-11-25"
-  acquired_on: ""
+  acquired_on: '2026-10-30'
   playtime_minutes: 103
   completed_count: 1
   tags: ["Steam"]
@@ -3498,7 +3494,7 @@
   finished_on: ""
   steam_appid: "641990"
   last_played_on: "2026-12-04"
-  acquired_on: ""
+  acquired_on: '2026-11-26'
   playtime_minutes: 640
   completed_count: 1
   tags: ["Steam"]
@@ -3527,7 +3523,7 @@
   finished_on: ""
   steam_appid: "4150720"
   last_played_on: "2026-12-16"
-  acquired_on: ""
+  acquired_on: '2026-12-14'
   playtime_minutes: 12
   completed_count: 1
   tags: ["Steam"]
@@ -3556,7 +3552,7 @@
   finished_on: ""
   steam_appid: "632470"
   last_played_on: "2026-12-20"
-  acquired_on: ""
+  acquired_on: '2026-12-19'
   playtime_minutes: 174
   completed_count: 1
   tags: ["Steam"]
@@ -3615,3 +3611,960 @@
     zh-cn: ""
     en: ""
     it: ""
+- id: steam-3446150
+  type: game
+  steam_appid: '3446150'
+  title:
+    zh-cn: "近月少女的礼仪2"
+    en: "Tsuki ni Yorisou Otome no Sahou 2"
+    it: "Tsuki ni Yorisou Otome no Sahou 2"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-3446150.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3446150/3e0af56375d3452e937b270f7c9c24e2bdb75e71/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-10'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/3446150
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-286690
+  type: game
+  steam_appid: '286690'
+  title:
+    zh-cn: "地铁 2033 重制版"
+    en: "Metro 2033 Redux"
+    it: "Metro 2033 Redux"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-286690.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/7c276efe09b88ba437ab80331c5ca3095e6f936d/library_capsule.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-23'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/286690
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1086940
+  type: game
+  steam_appid: '1086940'
+  title:
+    zh-cn: "博德之门 3"
+    en: "Baldur's Gate 3"
+    it: "Baldur's Gate 3"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1086940.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1086940
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-960910
+  type: game
+  steam_appid: '960910'
+  title:
+    zh-cn: "暴雨"
+    en: "Heavy Rain"
+    it: "Heavy Rain"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-960910.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960910/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-05'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/960910
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-2873080
+  type: game
+  steam_appid: '2873080'
+  title:
+    zh-cn: "不/存在的你，和我"
+    en: "The NOexistenceN of you AND me"
+    it: "The NOexistenceN of you AND me"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-2873080.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2873080/d5a75c416be5dca12ede6661c3bdb64b1f901ae8/library_600x900_schinese.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-28'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/2873080
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-960990
+  type: game
+  steam_appid: '960990'
+  title:
+    zh-cn: "超凡双生"
+    en: "Beyond: Two Souls"
+    it: "Beyond: Two Souls"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-960990.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-05'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/960990
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-287390
+  type: game
+  steam_appid: '287390'
+  title:
+    zh-cn: "地铁：最后的曙光 重制版"
+    en: "Metro: Last Light Redux"
+    it: "Metro: Last Light Redux"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-287390.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287390/59c1eb8e893936189fa10e55f1dcb10d8171559d/library_capsule.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-23'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/287390
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1222140
+  type: game
+  steam_appid: '1222140'
+  title:
+    zh-cn: "底特律：化身为人"
+    en: "Detroit: Become Human"
+    it: "Detroit: Become Human"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1222140.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-05'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1222140
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1776970
+  type: game
+  steam_appid: '1776970'
+  title:
+    zh-cn: "近月少女的礼仪"
+    en: "Tsuki ni Yorisou Otome no Sahou"
+    it: "Tsuki ni Yorisou Otome no Sahou"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1776970.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1776970/library_600x900_schinese.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-10'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1776970
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1144400
+  type: game
+  steam_appid: '1144400'
+  title:
+    zh-cn: "千恋＊万花"
+    en: "Senren＊Banka"
+    it: "Senren＊Banka"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1144400.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144400/library_600x900_schinese.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-26'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1144400
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-457140
+  type: game
+  steam_appid: '457140'
+  title:
+    zh-cn: "缺氧"
+    en: "Oxygen Not Included"
+    it: "Oxygen Not Included"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-457140.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/457140/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-21'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/457140
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1329410
+  type: game
+  steam_appid: '1329410'
+  title:
+    zh-cn: "雀魂麻将"
+    en: "Mahjong Soul"
+    it: "Mahjong Soul"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1329410.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1329410/1a58cfa95acd511b97903380e48c65e837d5bde9/library_600x900_schinese.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-07-16'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1329410
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-702050
+  type: game
+  steam_appid: '702050'
+  title:
+    zh-cn: "沙耶之歌"
+    en: "The Song of Saya"
+    it: "The Song of Saya"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-702050.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/702050/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-30'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/702050
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1426210
+  type: game
+  steam_appid: '1426210'
+  title:
+    zh-cn: "双人成行"
+    en: "It Takes Two"
+    it: "It Takes Two"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1426210.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-21'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1426210
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-2983250
+  type: game
+  steam_appid: '2983250'
+  title:
+    zh-cn: "AIR"
+    en: "AIR"
+    it: "AIR"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-2983250.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2983250/66bce8cbd72c3730d7880c4519120be484722fc1/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-26'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/2983250
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-431730
+  type: game
+  steam_appid: '431730'
+  title:
+    zh-cn: "Aseprite"
+    en: "Aseprite"
+    it: "Aseprite"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-431730.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431730/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/431730
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-255710
+  type: game
+  steam_appid: '255710'
+  title:
+    zh-cn: "城市：天际线"
+    en: "Cities: Skylines"
+    it: "Cities: Skylines"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-255710.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255710/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-26'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/255710
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-324160
+  type: game
+  steam_appid: '324160'
+  title:
+    zh-cn: "CLANNAD"
+    en: "CLANNAD"
+    it: "CLANNAD"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-324160.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/324160/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-30'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/324160
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-420100
+  type: game
+  steam_appid: '420100'
+  title:
+    zh-cn: "CLANNAD 外传"
+    en: "CLANNAD Side Stories"
+    it: "CLANNAD Side Stories"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-420100.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/420100/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-30'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/420100
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-251270
+  type: game
+  steam_appid: '251270'
+  title:
+    zh-cn: "尸体派对"
+    en: "Corpse Party"
+    it: "Corpse Party"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-251270.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251270/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/251270
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1273260
+  type: game
+  steam_appid: '1273260'
+  title:
+    zh-cn: "尸体派对（2021）"
+    en: "Corpse Party (2021)"
+    it: "Corpse Party (2021)"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1273260.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1273260/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1273260
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-730
+  type: game
+  steam_appid: '730'
+  title:
+    zh-cn: "反恐精英 2"
+    en: "Counter-Strike 2"
+    it: "Counter-Strike 2"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-730.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/library_600x900_schinese.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2025-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/730
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1388880
+  type: game
+  steam_appid: '1388880'
+  title:
+    zh-cn: "心跳文学部 Plus!"
+    en: "Doki Doki Literature Club Plus!"
+    it: "Doki Doki Literature Club Plus!"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1388880.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1388880/1f68025fec36c3bed516632ad85d5414f5b5eceb/library_capsule_schinese.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-21'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1388880
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-1943950
+  type: game
+  steam_appid: '1943950'
+  title:
+    zh-cn: "逃离后室"
+    en: "Escape the Backrooms"
+    it: "Escape the Backrooms"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1943950.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1943950/7f91890deae0cf3ac362bc573f2f7ef9b82dfa19/library_capsule.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-30'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/1943950
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-312840
+  type: game
+  steam_appid: '312840'
+  title:
+    zh-cn: "幻象杀手 重制版"
+    en: "Fahrenheit: Indigo Prophecy Remastered"
+    it: "Fahrenheit: Indigo Prophecy Remastered"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-312840.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/312840/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-05'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/312840
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-2396980
+  type: game
+  steam_appid: '2396980'
+  title:
+    zh-cn: "Fate/stay night REMASTERED"
+    en: "Fate/stay night REMASTERED"
+    it: "Fate/stay night REMASTERED"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-2396980.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2396980/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/2396980
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-2987800
+  type: game
+  steam_appid: '2987800'
+  title:
+    zh-cn: "魔法少女小圆 Magia Exedra"
+    en: "Madoka Magica Magia Exedra"
+    it: "Madoka Magica Magia Exedra"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-2987800.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2987800/852ed99b3f34e39a2e1ea782e5f1034932d6f08f/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2025-07-22'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/2987800
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-787480
+  type: game
+  steam_appid: '787480'
+  title:
+    zh-cn: "逆转裁判 123 成步堂精选集"
+    en: "Phoenix Wright: Ace Attorney Trilogy"
+    it: "Phoenix Wright: Ace Attorney Trilogy"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-787480.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-23'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/787480
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-825630
+  type: game
+  steam_appid: '825630'
+  title:
+    zh-cn: "命运石之门 0"
+    en: "STEINS;GATE 0"
+    it: "STEINS;GATE 0"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-825630.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/825630/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-11-10'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/825630
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-4924840
+  type: game
+  steam_appid: '4924840'
+  title:
+    zh-cn: "东方红魔乡：原典 ～ the Embodiment of Scarlet Devil"
+    en: "Touhou Koumakyou Classic ~ the Embodiment of Scarlet Devil"
+    it: "Touhou Koumakyou Classic ~ the Embodiment of Scarlet Devil"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-4924840.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4924840/170f3431258e5c7819dfd3e08154d62888a5fece/library_capsule.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/4924840
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-4659620
+  type: game
+  steam_appid: '4659620'
+  title:
+    zh-cn: "东方红魔乡：新典 ～ the Embodiment of Scarlet Devil"
+    en: "Touhou Koumakyou New Classic ~ the Embodiment of Scarlet Devil"
+    it: "Touhou Koumakyou New Classic ~ the Embodiment of Scarlet Devil"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-4659620.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4659620/31d735faf525bc7da186860bdf956108b404470f/library_capsule_schinese.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-12-19'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/4659620
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-206440
+  type: game
+  steam_appid: '206440'
+  title:
+    zh-cn: "去月球"
+    en: "To the Moon"
+    it: "To the Moon"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-206440.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/206440/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-23'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/206440
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
+- id: steam-462990
+  type: game
+  steam_appid: '462990'
+  title:
+    zh-cn: "智代 After ～It's a Wonderful Life～"
+    en: "Tomoyo After ~It's a Wonderful Life~ English Edition"
+    it: "Tomoyo After ~It's a Wonderful Life~ English Edition"
+  original_title:
+    zh-cn: ''
+    en: ''
+    it: ''
+  creator:
+    zh-cn: ''
+    en: ''
+    it: ''
+  cover: https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-462990.webp
+  cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/462990/library_600x900.jpg
+  year: ''
+  finished_on: ''
+  last_played_on: ''
+  acquired_on: '2026-10-30'
+  playtime_minutes: 0
+  completed_count: 0
+  tags: [Steam]
+  link: https://store.steampowered.com/app/462990
+  review:
+    zh-cn: ''
+    en: ''
+    it: ''
