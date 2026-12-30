@@ -2289,9 +2289,9 @@
   cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322330/library_600x900_2x.jpg
   year: ''
   finished_on: ''
-  last_played_on: '2026-01-17'
+  last_played_on: '2026-11-28'
   acquired_on: '2025-12-19'
-  playtime_minutes: 5316
+  playtime_minutes: 5323
   completed_count: 1
   tags:
     - Steam
@@ -2320,9 +2320,9 @@
   cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900_2x.jpg
   year: ''
   finished_on: ''
-  last_played_on: '2026-08-16'
+  last_played_on: '2026-09-12'
   acquired_on: '2026-07-28'
-  playtime_minutes: 4170
+  playtime_minutes: 10033
   completed_count: 1
   tags:
     - Steam
@@ -2353,7 +2353,7 @@
   finished_on: ''
   last_played_on: '2026-05-02'
   acquired_on: '2026-04-27'
-  playtime_minutes: 1428
+  playtime_minutes: 1429
   completed_count: 1
   tags:
     - Steam
@@ -2382,9 +2382,9 @@
   cover_source: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1325860/library_600x900_2x.jpg
   year: ''
   finished_on: ''
-  last_played_on: '2025-09-19'
+  last_played_on: '2026-09-26'
   acquired_on: '2025-09-03'
-  playtime_minutes: 810
+  playtime_minutes: 814
   completed_count: 1
   tags:
     - Steam
@@ -2599,9 +2599,9 @@
   cover_source: https://store.steampowered.com/app/4012810
   year: ''
   finished_on: ''
-  last_played_on: ''
+  last_played_on: '2026-12-23'
   acquired_on: '2026-08-06'
-  playtime_minutes: 0
+  playtime_minutes: 10231
   completed_count: 1
   tags:
     - Steam
@@ -3188,3 +3188,430 @@
     zh-cn: ''
     en: ''
     it: ''
+- id: steam-3269960
+  type: "game"
+  title:
+    zh-cn: "鼓手余命十日谭"
+    en: "Shiina Taki's Decameron"
+    it: "Shiina Taki's Decameron"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-3269960.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3269960/108105e9ff1c48544461b8f274f6af82b5f94b56/library_600x900.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "3269960"
+  last_played_on: "2026-08-20"
+  acquired_on: ""
+  playtime_minutes: 5
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/3269960"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-3101040
+  type: "game"
+  title:
+    zh-cn: "魔法少女的魔女审判"
+    en: "Magical Girl Witch Trials"
+    it: "Magical Girl Witch Trials"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-3101040.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/9c8e69f530a1c0d9188b92dcd2abb388156e6ebc/library_600x900_schinese.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "3101040"
+  last_played_on: "2026-10-21"
+  acquired_on: ""
+  playtime_minutes: 624
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/3101040"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-2302660
+  type: "game"
+  title:
+    zh-cn: "文字化化"
+    en: "Homicipher"
+    it: "Homicipher"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-2302660.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2302660/2dab0cbc1e97e6370aa79ef48d1ce73252429f6e/library_600x900_schinese.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "2302660"
+  last_played_on: "2026-10-21"
+  acquired_on: ""
+  playtime_minutes: 329
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/2302660"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-447530
+  type: "game"
+  title:
+    zh-cn: "VA-11 Hall-A：赛博朋克酒保行动"
+    en: "VA-11 Hall-A: Cyberpunk Bartender Action"
+    it: "VA-11 Hall-A: Cyberpunk Bartender Action"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-447530.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/447530/library_600x900.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "447530"
+  last_played_on: "2026-10-26"
+  acquired_on: ""
+  playtime_minutes: 727
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/447530"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-1129190
+  type: "game"
+  title:
+    zh-cn: "Our Life: Beginnings & Always"
+    en: "Our Life: Beginnings & Always"
+    it: "Our Life: Beginnings & Always"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1129190.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1129190/library_600x900.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "1129190"
+  last_played_on: "2026-11-03"
+  acquired_on: ""
+  playtime_minutes: 191
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/1129190"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-3528450
+  type: "game"
+  title:
+    zh-cn: "纸房子"
+    en: "Sweet Home"
+    it: "Sweet Home"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-3528450.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3528450/3e6ca3f381e3b800851a4018bb1070e793b4a61a/library_capsule_schinese.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "3528450"
+  last_played_on: "2026-10-29"
+  acquired_on: ""
+  playtime_minutes: 35
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/3528450"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-1989270
+  type: "game"
+  title:
+    zh-cn: "杀戮公主：纯净版"
+    en: "Slay the Princess — The Pristine Cut"
+    it: "Slay the Princess — The Pristine Cut"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-1989270.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/library_600x900.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "1989270"
+  last_played_on: "2026-10-31"
+  acquired_on: ""
+  playtime_minutes: 516
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/1989270"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-568220
+  type: "game"
+  title:
+    zh-cn: "脑叶公司"
+    en: "Lobotomy Corporation"
+    it: "Lobotomy Corporation"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-568220.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/568220/library_600x900.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "568220"
+  last_played_on: "2026-11-25"
+  acquired_on: ""
+  playtime_minutes: 3070
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/568220"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-2527500
+  type: "game"
+  title:
+    zh-cn: "米塔"
+    en: "MiSide"
+    it: "MiSide"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-2527500.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2527500/library_600x900_schinese.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "2527500"
+  last_played_on: "2026-11-14"
+  acquired_on: ""
+  playtime_minutes: 171
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/2527500"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-264710
+  type: "game"
+  title:
+    zh-cn: "深海迷航"
+    en: "Subnautica"
+    it: "Subnautica"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-264710.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900_schinese.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "264710"
+  last_played_on: "2026-11-25"
+  acquired_on: ""
+  playtime_minutes: 103
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/264710"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-641990
+  type: "game"
+  title:
+    zh-cn: "逃脱者 2"
+    en: "The Escapists 2"
+    it: "The Escapists 2"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-641990.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/641990/library_600x900.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "641990"
+  last_played_on: "2026-12-04"
+  acquired_on: ""
+  playtime_minutes: 640
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/641990"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-4150720
+  type: "game"
+  title:
+    zh-cn: "酒鬼女神的酒诡"
+    en: "Drunken Goddess Reflux"
+    it: "Drunken Goddess Reflux"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-4150720.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4150720/9adbabb3c329b7641e451b53975ec18e6c3e566a/library_capsule_schinese.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "4150720"
+  last_played_on: "2026-12-16"
+  acquired_on: ""
+  playtime_minutes: 12
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/4150720"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: steam-632470
+  type: "game"
+  title:
+    zh-cn: "极乐迪斯科：最终剪辑版"
+    en: "Disco Elysium - The Final Cut"
+    it: "Disco Elysium - The Final Cut"
+  original_title:
+    zh-cn: ""
+    en: ""
+    it: ""
+  creator:
+    zh-cn: ""
+    en: ""
+    it: ""
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/steam-632470.webp"
+  cover_source: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632470/library_600x900.jpg"
+  year: ""
+  finished_on: ""
+  steam_appid: "632470"
+  last_played_on: "2026-12-20"
+  acquired_on: ""
+  playtime_minutes: 174
+  completed_count: 1
+  tags: ["Steam"]
+  link: "https://store.steampowered.com/app/632470"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: manual-madoka-walpurgis
+  type: "movie"
+  title:
+    zh-cn: "剧场版 魔法少女小圆〈魔女之夜的回天〉"
+    en: "Puella Magi Madoka Magica the Movie: Walpurgisnacht Rising"
+    it: "Puella Magi Madoka Magica – Il film: Walpurgisnacht Rising"
+  original_title:
+    zh-cn: "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉"
+    en: "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉"
+    it: "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉"
+  creator:
+    zh-cn: "新房昭之、宫本幸裕"
+    en: "Akiyuki Shinbo, Yukihiro Miyamoto"
+    it: "Akiyuki Shinbo, Yukihiro Miyamoto"
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/manual-madoka-walpurgis.webp"
+  cover_source: "https://www.madoka-magica.com/wr/assets/img/kv/kv_5.webp"
+  year: "2026"
+  finished_on: "2026-12-10"
+  completed_count: 1
+  tags: []
+  link: "https://www.madoka-magica.com/wr/"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
+- id: manual-ghost-in-the-shell-1995
+  type: "movie"
+  title:
+    zh-cn: "攻壳机动队"
+    en: "Ghost in the Shell"
+    it: "Ghost in the Shell"
+  original_title:
+    zh-cn: "GHOST IN THE SHELL / 攻殻機動隊"
+    en: "GHOST IN THE SHELL / 攻殻機動隊"
+    it: "GHOST IN THE SHELL / 攻殻機動隊"
+  creator:
+    zh-cn: "押井守"
+    en: "Mamoru Oshii"
+    it: "Mamoru Oshii"
+  cover: "https://github.com/Vesaluna/picx-images-hosting/raw/master/media-library/manual-ghost-in-the-shell-1995.webp"
+  cover_source: "https://upload.wikimedia.org/wikipedia/en/c/ca/Ghostintheshellposter.jpg"
+  year: "1995"
+  finished_on: "2026-12-21"
+  completed_count: 1
+  tags: []
+  link: "https://www.productionig.com/contents/works/02_/000037.html"
+  review:
+    zh-cn: ""
+    en: ""
+    it: ""
