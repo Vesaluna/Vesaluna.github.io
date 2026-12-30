@@ -143,7 +143,17 @@ hexo.extend.helper.register('media_items', function mediaItems(page) {
   const items = mediaData().map((item) => {
     const requestedReview = localized(item.review && item.review[language], language);
     const chineseReview = localized(item.review && item.review['zh-cn'], 'zh-cn');
-    const period = mediaPeriod(item.finished_on, language);
+    const game = item.type === 'game' && !item.software;
+    const perfectOn = game ? dateOnly(item.all_achievements_on) : '';
+    const finishedOn = dateOnly(item.finished_on) || perfectOn;
+    const period = mediaPeriod(finishedOn, language);
+    let status = '';
+    if (game) {
+      if (perfectOn) status = 'GamePerfect';
+      else if (finishedOn) status = 'GameCompleted';
+      else if (item.last_played_on || item.playtime_minutes > 0) status = 'GamePlaying';
+      else if (item.playtime_minutes === 0) status = 'GameUnstarted';
+    }
     return {
       id: item.id,
       type: item.type,
@@ -152,7 +162,8 @@ hexo.extend.helper.register('media_items', function mediaItems(page) {
       creator: localized(item.creator, language),
       cover: item.cover,
       year: item.year,
-      finishedOn: dateOnly(item.finished_on),
+      finishedOn, status, perfectOn,
+      achievementCount: item.achievement_count,
       lastPlayedOn: dateOnly(item.last_played_on),
       acquiredOn: dateOnly(item.acquired_on),
       playtime: mediaPlaytime(item.playtime_minutes, language),

@@ -33,6 +33,12 @@ Movies: Film & TV
 OpenReview: 'Open “%s”'
 Close: Close
 FinishedOn: Finished on
+GameStatus: Game status
+GamePerfect: All achievements
+GameCompleted: Completed
+GamePlaying: In progress
+GameUnstarted: Not started
+PerfectOn: All achievements unlocked on
 SteamPlaytime: Steam playtime
 LastPlayedOn: Last played
 SteamAcquiredOn: Added to Steam library

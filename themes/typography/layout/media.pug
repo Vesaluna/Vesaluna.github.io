@@ -68,7 +68,17 @@ block content
                                         p.media-detail
                                             strong= __('Year') + ': '
                                             = item.year
-                                    if item.finishedOn
+                                    if item.status
+                                        p.media-detail
+                                            strong= __('GameStatus') + ': '
+                                            = __(item.status)
+                                            if item.perfectOn && item.achievementCount
+                                                = ' · ' + item.achievementCount + '/' + item.achievementCount
+                                    if item.perfectOn
+                                        p.media-detail
+                                            strong= __('PerfectOn') + ': '
+                                            = item.perfectOn
+                                    if item.finishedOn && item.finishedOn !== item.perfectOn
                                         p.media-detail
                                             strong= __('FinishedOn') + ': '
                                             = item.finishedOn

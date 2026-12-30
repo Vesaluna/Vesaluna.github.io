@@ -33,6 +33,12 @@ Movies: 影视
 OpenReview: 查看『%s』
 Close: 关闭
 FinishedOn: 完成于
+GameStatus: 游戏状态
+GamePerfect: 全成就
+GameCompleted: 已通关
+GamePlaying: 游玩中
+GameUnstarted: 未开始
+PerfectOn: 全成就达成于
 SteamPlaytime: Steam 游戏时长
 LastPlayedOn: 最后游玩
 SteamAcquiredOn: Steam 入库时间

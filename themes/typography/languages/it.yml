@@ -33,6 +33,12 @@ Movies: Film e serie TV
 OpenReview: 'Apri “%s”'
 Close: Chiudi
 FinishedOn: Completato il
+GameStatus: Stato del gioco
+GamePerfect: Tutti gli obiettivi
+GameCompleted: Completato
+GamePlaying: In corso
+GameUnstarted: Non iniziato
+PerfectOn: Ultimo obiettivo sbloccato il
 SteamPlaytime: Tempo di gioco su Steam
 LastPlayedOn: Ultimo avvio
 SteamAcquiredOn: Aggiunto alla libreria Steam
